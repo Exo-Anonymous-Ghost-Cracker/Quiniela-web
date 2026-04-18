@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiniela</title>
+</head>
+<body>
+
+  <h1>Registro Quiniela</h1>
+
+  <form name="quiniela" method="POST" data-netlify="true" enctype="multipart/form-data">
+    
+    <input type="hidden" name="form-name" value="quiniela">
+
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" required><br><br>
+
+    <label>Número de celular:</label><br>
+    <input type="tel" name="celular" required><br><br>
+
+    <label>Quiniela (partidos):</label><br>
+    <textarea name="quiniela" required></textarea><br><br>
+
+    <label>Comprobante de pago:</label><br>
+    <input type="file" name="comprobante" required><br><br>
+
+    <button type="submit">Enviar</button>
+
+  </form>
+
+</body>
+</html>
